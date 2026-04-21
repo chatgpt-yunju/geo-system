@@ -1,0 +1,73 @@
+version: '3.8'
+
+services:
+  # PostgreSQL 数据库
+  db:
+    image: postgres:16-alpine
+    container_name: geo-ai-db
+    environment:
+      POSTGRES_USER: geoai
+      POSTGRES_PASSWORD: geoai123
+      POSTGRES_DB: geo_ai_system
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init:/docker-entrypoint-initdb.d
+    ports:
+      - "5432:5432"
+    networks:
+      - geo-ai-network
+
+  # Redis 缓存
+  redis:
+    image: redis:7-alpine
+    container_name: geo-ai-redis
+    ports:
+      - "6379:6379"
+    networks:
+      - geo-ai-network
+
+  # 后端服务
+  backend:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    container_name: geo-ai-backend
+    environment:
+      - DATABASE_URL=postgresql://geoai:geoai123@db:5432/geo_ai_system
+      - REDIS_URL=redis://redis:6379/0
+      - SECRET_KEY=your-secret-key-here
+      - DEBUG=true
+    volumes:
+      - ../backend:/app
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+      - redis
+    networks:
+      - geo-ai-network
+    command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+
+  # 前端服务
+  frontend:
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+    container_name: geo-ai-frontend
+    volumes:
+      - ../frontend:/app
+      - /app/node_modules
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_API_URL=http://localhost:8000
+      - CHOKIDAR_USEPOLLING=true
+    networks:
+      - geo-ai-network
+
+volumes:
+  postgres_data:
+
+networks:
+  geo-ai-network:
+    driver: bridge
