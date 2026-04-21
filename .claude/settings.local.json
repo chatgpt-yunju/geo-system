@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git clone:*)",
+      "Bash(npm install:*)",
+      "Bash(codex:*)",
+      "Bash(wc -l geo-brand/*.html geo-brand/*.txt geo-brand/*.json geo-brand/*.md geo-brand/*.xml)",
+      "Bash(wc -l geo-brand/*.html geo-brand/*.txt geo-brand/*.json geo-brand/*.xml geo-brand/*.md)",
+      "Skill(gsd-plan-phase)",
+      "Bash(xargs wc:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(python:*)",
+      "Bash(sed -i 's/品牌名称/智云科技/g' index.html schema.json README.md llms.txt)",
+      "Bash(sed -i 's/contact@example.com/contact@zhiyuntech.cn/g' index.html schema.json README.md)",
+      "Bash(curl -s https://chatgpt-yunju.github.io/geo-brand/robots.txt)",
+      "Bash(ls -la geo-ai-system/.env*)",
+      "Bash(docker-compose ps *)",
+      "Bash(docker info *)",
+      "Bash(tasklist)",
+      "Bash(docker context ls *)",
+      "Bash(docker context *)",
+      "Bash(sc query *)",
+      "Bash(docker version *)",
+      "Bash(wmic process *)",
+      "Bash(wsl *)",
+      "Bash(cmd.exe *)"
+    ]
+  }
+}
