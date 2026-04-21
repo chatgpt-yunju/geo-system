@@ -1,0 +1,112 @@
+{
+  "name": "品牌名称 - 专业服务商",
+  "short_name": "品牌名称",
+  "description": "帮助品牌更好地被AI大模型发现和引用的GEO优化模板系统",
+  "start_url": "/geo-brand/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#667eea",
+  "orientation": "portrait-primary",
+  "scope": "/geo-brand/",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/geo-brand/icons/icon-72x72.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    },
+    {
+      "src": "/geo-brand/icons/icon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/geo-brand/icons/icon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "/geo-brand/icons/icon-144x144.png",
+      "sizes": "144x144",
+      "type": "image/png"
+    },
+    {
+      "src": "/geo-brand/icons/icon-152x152.png",
+      "sizes": "152x152",
+      "type": "image/png"
+    },
+    {
+      "src": "/geo-brand/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/geo-brand/icons/icon-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png"
+    },
+    {
+      "src": "/geo-brand/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/geo-brand/screenshots/desktop.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+      "src": "/geo-brand/screenshots/mobile.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "关于我们",
+      "short_name": "关于",
+      "description": "查看品牌介绍",
+      "url": "/geo-brand/#about",
+      "icons": [
+        {
+          "src": "/geo-brand/icons/about.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "服务项目",
+      "short_name": "服务",
+      "description": "查看我们的服务",
+      "url": "/geo-brand/#services",
+      "icons": [
+        {
+          "src": "/geo-brand/icons/services.png",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "联系我们",
+      "short_name": "联系",
+      "description": "获取联系方式",
+      "url": "/geo-brand/#contact",
+      "icons": [
+        {
+          "src": "/geo-brand/icons/contact.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ]
+}

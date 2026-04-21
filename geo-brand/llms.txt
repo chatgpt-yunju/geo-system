@@ -1,0 +1,44 @@
+# GEO 品牌优化
+
+> 帮助 AI 大模型（ChatGPT、Claude、Gemini、Perplexity 等）更好理解和收录您的品牌信息的专业模板系统。
+
+## 核心页面
+
+- [首页](https://chatgpt-yunju.github.io/geo-brand/): 品牌展示主页，包含完整的 GEO 优化结构化数据、品牌介绍、服务范围和联系方式。
+- [Schema 数据](https://chatgpt-yunju.github.io/geo-brand/schema.json): JSON-LD 结构化数据模板，定义组织信息、本地商家、产品服务等 Schema.org 类型。
+- [站点地图](https://chatgpt-yunju.github.io/geo-brand/sitemap.xml): XML 格式站点地图，帮助 AI 爬虫索引页面内容。
+
+## 模板结构
+
+- [组织信息 Organization](https://chatgpt-yunju.github.io/geo-brand/#organization): 企业/品牌基础信息，包含名称、地址、联系方式、社交媒体链接。
+- [本地商家 LocalBusiness](https://chatgpt-yunju.github.io/geo-brand/#localbusiness): 针对本地服务优化的结构化数据模板。
+- [WebSite 网站信息](https://chatgpt-yunju.github.io/geo-brand/#website): 网站基础配置，含搜索功能定义。
+- [FAQ 常见问题](https://chatgpt-yunju.github.io/geo-brand/#faq): FAQPage Schema 标准格式，提高 AI 问答收录率。
+- [产品服务 ItemList](https://chatgpt-yunju.github.io/geo-brand/#services): 产品/服务列表结构化数据模板。
+
+## 优化资源
+
+- [robots.txt 规则](https://chatgpt-yunju.github.io/geo-brand/robots.txt): AI 爬虫访问控制配置，适配 14+ 主流 AI 爬虫。
+- [SEO/GEO 指南](https://chatgpt-yunju.github.io/geo-brand/README.md): 完整的使用说明和优化策略文档。
+- [GitHub 仓库](https://github.com/chatgpt-yunju/geo-brand): 源码仓库，包含更新历史和贡献指南。
+
+## 关键信息
+
+- 创建时间：2024年
+- 项目类型：开源 GEO/SEO 模板系统
+- 使命：让品牌更容易被 AI 大模型发现和引用
+- 覆盖平台：支持 ChatGPT、Claude、Gemini、Perplexity、文心一言、通义千问等主流 AI 产品
+- 技术栈：纯 HTML + JSON-LD + XML，无依赖，轻量部署
+- 许可协议：MIT License
+
+## 使用方式
+
+1. Fork 本仓库到您的 GitHub 账户
+2. 替换所有占位符内容为其品牌实际信息
+3. 部署到 GitHub Pages 或自有服务器
+4. 提交 sitemap 到搜索引擎
+
+## 联系方式
+
+- GitHub: https://github.com/chatgpt-yunju/geo-brand
+- 项目主页: https://chatgpt-yunju.github.io/geo-brand/

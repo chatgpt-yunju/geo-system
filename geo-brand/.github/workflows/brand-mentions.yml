@@ -1,0 +1,81 @@
+# -*- coding: utf-8 -*-
+# brand-mentions.yml - GitHub Actions Workflow
+# =============================================
+#
+# 自动监测品牌在以下平台的提及情况：
+# - Google 搜索
+# - Bing 搜索
+# - Reddit
+# - GitHub Discussion
+# - Hacker News (Algolia)
+#
+# 使用方法:
+# 1. 在 GitHub 仓库的 Actions 页面启用此工作流
+# 2. 设置 Actions 权限: Settings > Actions > General > Workflow permissions > Read and write permissions
+# 3. 调整 BRAND_KEYWORDS 为你的品牌关键词
+
+name: 🔍 品牌提及监测
+
+on:
+  schedule:
+    # 每天 UTC 08:00 运行 (北京时间 16:00)
+    - cron: '0 8 * * *'
+  workflow_dispatch:  # 允许手动触发
+    inputs:
+      keywords:
+        description: '搜索关键词 (逗号分隔)'
+        required: false
+        default: '品牌名称'
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+
+    - name: Install dependencies
+      run: |
+        pip install requests beautifulsoup4 aiohttp
+
+    - name: Run brand mention scanner
+      env:
+        BRAND_KEYWORDS: ${{ github.event.inputs.keywords || '品牌名称' }}
+        DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}  # 可选：Discord 通知
+        EMAIL_SECRET: ${{ secrets.EMAIL_WEBHOOK }}  # 可选：邮件通知
+      run: |
+        python scripts/brand-monitor.py
+
+    - name: Upload scan results
+      uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: scan-results
+        path: reports/
+        retention-days: 30
+
+    - name: Create issue if new mentions found
+      if: env.NEW_MENTIONS == 'true'
+      uses: actions/github-script@v7
+      with:
+        script: |
+          const title = `🔍 发现新的品牌提及 (${new Date().toISOString().split('T')[0]})`;
+          const body = `检查 ${{ env.SUMMARY_REPORT }} 了解详情。
+
+          如需查看详细报告，请在 Actions Run 中查看 artifacts。`;
+          github.rest.issues.create({
+            owner: context.repo.owner,
+            repo: context.repo.repo,
+            title: title,
+            body: body,
+            labels: ['brand-mentions', 'automated']
+          });

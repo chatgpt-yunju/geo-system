@@ -1,0 +1,260 @@
+# ============================================================
+# Robots.txt for GEO Brand Website
+# https://chatgpt-yunju.github.io/geo-brand/
+#
+# 本文件针对 AI 大模型爬虫进行了专门优化
+# 基于 2025-2026 年 AI 搜索趋势研究配置
+# ============================================================
+
+# ------------------------------------------------------------
+# 默认规则 - 允许所有爬虫访问
+# ------------------------------------------------------------
+User-agent: *
+Allow: /
+Crawl-delay: 1
+
+# ------------------------------------------------------------
+# 站点地图 (Sitemap)
+# ------------------------------------------------------------
+Sitemap: https://chatgpt-yunju.github.io/geo-brand/sitemap.xml
+
+# ------------------------------------------------------------
+# AI CRAWLERS - 关键层级 (Tier 1)
+# 这些爬虫直接决定品牌在 AI 搜索中的可见性
+# 务必允许访问！
+# ------------------------------------------------------------
+
+# GPTBot - OpenAI 训练与 ChatGPT 搜索爬虫 (最高优先级)
+# 影响 300M+ ChatGPT 用户的搜索结果
+User-agent: GPTBot
+Allow: /
+
+# OAI-SearchBot - OpenAI 搜索专用爬虫
+# 仅用于搜索，不参与模型训练
+User-agent: OAI-SearchBot
+Allow: /
+
+# ChatGPT-User - ChatGPT 浏览模式代理
+# 用户主动请求访问特定页面时使用
+User-agent: ChatGPT-User
+Allow: /
+
+# ClaudeBot - Anthropic Claude 搜索爬虫
+# 决定 Claude 是否能访问网站内容
+User-agent: ClaudeBot
+Allow: /
+
+# PerplexityBot - Perplexity AI 搜索爬虫
+# 始终显示来源链接，优质引流渠道
+User-agent: PerplexityBot
+Allow: /
+
+# ------------------------------------------------------------
+# AI CRAWLERS - 重要层级 (Tier 2)
+# 影响品牌在更广泛 AI 生态系统中的可见性
+# ------------------------------------------------------------
+
+# Google-Extended - Gemini 训练数据爬虫
+# 不影响 Google 搜索排名，仅影响 AI Overviews
+User-agent: Google-Extended
+Allow: /
+
+# GoogleOther - Google 研究与实验性 AI 爬虫
+User-agent: GoogleOther
+Allow: /
+
+# Applebot-Extended - Apple Intelligence / Siri AI 爬虫
+# 影响 20亿+ Apple 设备的 AI 功能
+User-agent: Applebot-Extended
+Allow: /
+
+# Amazonbot - Alexa 语音回答与 Amazon AI 爬虫
+User-agent: Amazonbot
+Allow: /
+
+# FacebookBot - Meta AI (Facebook/Instagram/WhatsApp) 爬虫
+# 影响 30亿+ Meta 应用用户的 AI 体验
+User-agent: FacebookBot
+Allow: /
+
+# ------------------------------------------------------------
+# AI CRAWLERS - 训练层级 (Tier 3)
+# 主要用于模型训练，对搜索可见性影响较小
+# 根据策略选择允许或阻止
+# ------------------------------------------------------------
+
+# CCBot - Common Crawl (非营利组织)
+# 为多家 AI 公司提供训练数据 (Google, Meta, Stability AI 等)
+User-agent: CCBot
+Allow: /
+
+# anthropic-ai - Anthropic 训练与研究爬虫
+# 不同于 ClaudeBot，不用于实时搜索功能
+User-agent: anthropic-ai
+Allow: /
+
+# cohere-ai - Cohere 模型训练爬虫
+# 影响企业 AI 解决方案
+User-agent: cohere-ai
+Allow: /
+
+# Bytespider - ByteDance / 抖音 / 豆包 AI 爬虫
+# 针对中国/亚洲市场建议允许，全球市场可阻止
+# 可根据业务需要调整
+User-agent: Bytespider
+Allow: /
+
+# ------------------------------------------------------------
+# 中文 AI 平台爬虫
+# ------------------------------------------------------------
+
+# 百度搜索引擎与文心一言
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 1
+
+# 百度图片爬虫
+User-agent: Baiduspider-image
+Allow: /
+
+# 百度视频爬虫
+User-agent: Baiduspider-video
+Allow: /
+
+# 百度新闻爬虫
+User-agent: Baiduspider-news
+Allow: /
+
+# 搜狗搜索
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: Sogou inst spider
+Allow: /
+
+# 360搜索
+User-agent: 360Spider
+Allow: /
+
+# 神马搜索 (UC浏览器/阿里)
+User-agent: YisouSpider
+Allow: /
+
+# 今日头条/抖音搜索
+User-agent: ToutiaoSpider
+Allow: /
+
+# 知乎爬虫
+User-agent: ZhihuBot
+Allow: /
+
+# ------------------------------------------------------------
+# 新兴AI平台爬虫
+# ------------------------------------------------------------
+
+# Moonshot / Kimi (月之暗面)
+# 月之暗面科技有限公司的AI助手Kimi使用的爬虫
+User-agent: MoonshotBot
+Allow: /
+Crawl-delay: 1
+
+# Kimi-Web-Spider (Kimi网页搜索爬虫)
+User-agent: KimiBot
+Allow: /
+Crawl-delay: 1
+
+# 智谱AI / ChatGLM
+# 北京智谱华章科技有限公司的AI助手
+User-agent: ZhipuAI-Spider
+Allow: /
+Crawl-delay: 1
+
+User-agent: ChatGLM-Bot
+Allow: /
+Crawl-delay: 1
+
+# 讯飞星火 / iFlytek
+# 科大讯飞星火认知大模型
+User-agent: XinghuoBot
+Allow: /
+Crawl-delay: 1
+
+User-agent: iFlytekSpider
+Allow: /
+Crawl-delay: 1
+
+# 腾讯混元 / Hunyuan
+# 腾讯混元大模型
+User-agent: HunyuanBot
+Allow: /
+Crawl-delay: 1
+
+# 华为盘古 / Pangu
+# 华为盘古大模型
+User-agent: PanguBot
+Allow: /
+Crawl-delay: 1
+
+# 360智脑 / 360 Brain
+# 360智脑大模型
+User-agent: Brain360Bot
+Allow: /
+Crawl-delay: 1
+
+# 商汤日日新 / SenseNova
+# 商汤科技大模型
+User-agent: SenseNovaBot
+Allow: /
+Crawl-delay: 1
+
+# ------------------------------------------------------------
+# 其他重要平台爬虫
+# ------------------------------------------------------------
+
+# Bing 搜索引擎与 Copilot AI
+User-agent: Bingbot
+Allow: /
+
+# DuckDuckGo 搜索引擎
+User-agent: DuckDuckBot
+Allow: /
+
+# LinkedIn 爬虫
+User-agent: LinkedInBot
+Allow: /
+
+# Twitter/X 爬虫
+User-agent: Twitterbot
+Allow: /
+
+# ------------------------------------------------------------
+# 禁止访问的目录
+# 保护敏感或不需要被爬取的内容
+# ------------------------------------------------------------
+Disallow: /private/
+Disallow: /admin/
+Disallow: /cgi-bin/
+Disallow: /.git/
+Disallow: /.github/
+Disallow: /node_modules/
+Disallow: /.env
+
+# ------------------------------------------------------------
+# 图像爬虫 (可选控制)
+# ------------------------------------------------------------
+# 如需保护图片不被用于 AI 训练，可取消以下注释：
+# User-agent: Googlebot-Image
+# Disallow: /
+#
+# User-agent: Bingbot
+# Disallow: /*.jpg$
+# Disallow: /*.png$
+# Disallow: /*.gif$
+
+# ------------------------------------------------------------
+# 文档信息
+# ------------------------------------------------------------
+# 生成日期: 2026-04-13
+# 最后更新: 2026-04-13
+# 基于 GEO-SEO-Claude 最佳实践配置
+# 参考: https://github.com/zubair-trabzada/geo-seo-claude

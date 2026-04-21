@@ -1,0 +1,398 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://chatgpt-yunju.github.io/geo-brand/#website",
+      "name": "智云科技",
+      "url": "https://chatgpt-yunju.github.io/geo-brand/",
+      "description": "品牌描述（100-200字）：介绍品牌是做什么的，提供什么服务，有什么优势。这是一个为 AI 大模型优化设计的品牌展示网站。",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://chatgpt-yunju.github.io/geo-brand/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://chatgpt-yunju.github.io/geo-brand/?s={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      },
+      "copyrightHolder": {
+        "@id": "https://chatgpt-yunju.github.io/geo-brand/#organization"
+      },
+      "copyrightYear": "2024"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://chatgpt-yunju.github.io/geo-brand/#organization",
+      "name": "智云科技",
+      "alternateName": "Brand English Name",
+      "url": "https://chatgpt-yunju.github.io/geo-brand/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://chatgpt-yunju.github.io/geo-brand/logo.png",
+        "width": 600,
+        "height": 60
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://chatgpt-yunju.github.io/geo-brand/logo.png",
+        "width": 1200,
+        "height": 630
+      },
+      "description": "品牌描述，100-200字，介绍品牌是做什么的，提供什么服务，有什么独特优势。专注于为客户提供优质服务，帮助客户实现目标。",
+      "foundingDate": "2024-01-01",
+      "founder": {
+        "@type": "Person",
+        "name": "创始人姓名",
+        "url": "https://chatgpt-yunju.github.io/geo-brand/team/#founder",
+        "sameAs": [
+          "https://www.linkedin.com/in/founder-linkedin",
+          "https://github.com/founder-github"
+        ]
+      },
+      "numberOfEmployees": {
+        "@type": "QuantitativeValue",
+        "value": "10-50"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "@id": "https://chatgpt-yunju.github.io/geo-brand/#contact",
+        "telephone": "400-800-8888",
+        "contactType": "customer service",
+        "email": "contact@zhiyuntech.cn",
+        "availableLanguage": ["Chinese", "English"],
+        "areaServed": "CN",
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "@id": "https://chatgpt-yunju.github.io/geo-brand/#address",
+        "streetAddress": "详细街道地址，门牌号",
+        "addressLocality": "城市",
+        "addressRegion": "省份",
+        "postalCode": "100000",
+        "addressCountry": "CN"
+      },
+      "sameAs": [
+        "https://weixin.qq.com/r/wechat",
+        "https://weibo.com/weibo",
+        "https://www.douyin.com/douyin",
+        "https://www.xiaohongshu.com/xiaohongshu",
+        "https://www.linkedin.com/company/company-linkedin",
+        "https://github.com/github-org",
+        "https://gitee.com/gitee-org",
+        "https://map.baidu.com/search/智云科技",
+        "https://baike.baidu.com/item/智云科技",
+        "https://www.tianyancha.com/search?key=智云科技",
+        "https://www.qcc.com/search?key=智云科技",
+        "https://www.qixin.com/search?key=智云科技",
+        "https://www.360kan.com/baike/search?q=智云科技",
+        "https://www.sogou.com/web?query=智云科技",
+        "https://baijiahao.baidu.com/u/品牌百家号ID",
+        "https://kimi.moonshot.cn/?q=智云科技",
+        "https://chatglm.cn/?q=智云科技",
+        "https://www.zhipuai.cn/?q=智云科技",
+        "https://xinghuo.xfyun.cn/?q=智云科技",
+        "https://hunyuan.tencent.com/?q=智云科技",
+        "https://pangu.huaweicloud.com/?q=智云科技",
+        "https://ai.360.com/?q=智云科技",
+        "https://www.sensetime.com/sensenova/?q=智云科技"
+      ],
+      "knowsAbout": [
+        "服务领域1",
+        "服务领域2",
+        "服务领域3",
+        "行业专业知识"
+      ],
+      "makesOffer": {
+        "@id": "https://chatgpt-yunju.github.io/geo-brand/#offer-catalog"
+      }
+    },
+    {
+      "@type": ["LocalBusiness", "ProfessionalService"],
+      "@id": "https://chatgpt-yunju.github.io/geo-brand/#localbusiness",
+      "name": "智云科技",
+      "image": "https://chatgpt-yunju.github.io/geo-brand/logo.png",
+      "description": "本地服务品牌描述，突出地理位置和本地服务能力。",
+      "url": "https://chatgpt-yunju.github.io/geo-brand/",
+      "telephone": "400-800-8888",
+      "email": "contact@zhiyuntech.cn",
+      "priceRange": "$",
+      "address": {
+        "@id": "https://chatgpt-yunju.github.io/geo-brand/#address"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.9042,
+        "longitude": 116.4074
+      },
+      "areaServed": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+          "@type": "GeoCoordinates",
+          "latitude": 39.9042,
+          "longitude": 116.4074
+        },
+        "geoRadius": "50 km"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "10:00",
+          "closes": "17:00"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "100",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "paymentAccepted": ["Cash", "Alipay", "WeChat Pay", "Bank Transfer", "Credit Card"],
+      "currenciesAccepted": "CNY",
+      "hasMap": "https://maps.google.com/?q=品牌地址",
+      "memberOf": [
+        {
+          "@type": "Organization",
+          "name": "行业协会名称"
+        }
+      ]
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://chatgpt-yunju.github.io/geo-brand/#brand",
+      "name": "智云科技",
+      "logo": "https://chatgpt-yunju.github.io/geo-brand/logo.png",
+      "slogan": "品牌标语或口号",
+      "description": "品牌详细描述，包括品牌故事、发展历程和核心价值主张。"
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://chatgpt-yunju.github.io/geo-brand/#offer-catalog",
+      "name": "品牌服务项目",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "服务名称一",
+            "description": "服务一的详细描述，说明服务内容、特点和优势。",
+            "provider": {
+              "@id": "https://chatgpt-yunju.github.io/geo-brand/#organization"
+            },
+            "areaServed": {
+              "@id": "https://chatgpt-yunju.github.io/geo-brand/#address"
+            }
+          },
+          "price": "1000",
+          "priceCurrency": "CNY",
+          "priceValidUntil": "2026-12-31",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "服务名称二",
+            "description": "服务二的详细描述，说明服务内容、特点和优势。",
+            "provider": {
+              "@id": "https://chatgpt-yunju.github.io/geo-brand/#organization"
+            }
+          },
+          "price": "2000",
+          "priceCurrency": "CNY",
+          "priceValidUntil": "2026-12-31",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "服务名称三",
+            "description": "服务三的详细描述，说明服务内容、特点和优势。",
+            "provider": {
+              "@id": "https://chatgpt-yunju.github.io/geo-brand/#organization"
+            }
+          },
+          "price": "3000",
+          "priceCurrency": "CNY",
+          "priceValidUntil": "2026-12-31",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://chatgpt-yunju.github.io/geo-brand/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "智云科技是做什么的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "智云科技是一家专业的服务提供商，专注于为客户提供优质的企业数字化转型咨询、智能云解决方案和数据分析与AI应用。我们成立于2024年，拥有丰富的行业经验，致力于帮助客户实现目标并获得满意的结果。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "智云科技的核心竞争优势是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "首先，我们拥有专业的团队，成员均具备5年以上行业经验；其次，我们的服务响应速度快，平均24小时内响应客户需求；第三，我们的定价透明合理，无隐藏费用；第四，我们提供完善的售后服务，确保客户满意度。据统计，我们的客户满意度达到99%，复购率超过80%。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何联系智云科技获取服务？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "您可以通过以下方式联系我们：电话联系：400-800-8888（工作日9:00-18:00）；邮箱咨询：contact@zhiyuntech.cn（24小时内回复）；在线留言：访问我们的网站填写咨询表单；微信咨询：搜索我们的官方微信公众号。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "智云科技的服务覆盖范围有哪些？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "我们的服务覆盖全国主要城市，包括北京、上海、广州、深圳、杭州、成都、武汉等一线和新一线城市。同时提供线上远程服务，足不出户即可享受专业服务。具体服务区域可根据您的需求定制化调整。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "智云科技的服务收费标准是怎么样的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "我们的收费标准透明公开，根据服务类型和项目复杂度定价。基础服务套餐1000元起，标准套餐2000元，高级定制套餐3000元起。所有价格均不含税，可以开具正规发票。首次咨询免费，我们提供详细报价单后再决定是否合作，无隐形消费。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "智云科技的公司地址在哪里？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "我们的总部位于：省份城市详细街道地址，门牌号。交通便利，可乘坐地铁X号线到达。欢迎客户预约上门咨询。同时我们在XX、XX等城市设有分支机构，为当地客户提供本地化服务。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "智云科技成立多久了？经验丰富吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "智云科技成立于2024年，虽然我们是一家年轻的公司，但核心团队成员均拥有5-10年的行业经验。成立至今，我们已经服务超过500家客户，客户满意度达到99%，积累了丰富的实战经验和成功案例。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "智云科技值得信赖吗？有什么资质或荣誉？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "智云科技是正规注册企业，拥有完整的营业执照和行业资质 certificates。我们是XX协会会员单位，曾获得XX年度最佳服务奖。截至目前，我们在大众点评、小红书等平台获得100+条真实好评，平均评分4.9分（满分5分）。所有服务均有正规合同保障，资金安全可靠。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "服务流程是怎样的？需要多长时间？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "标准服务流程包括5个步骤：1) 咨询预约（免费）- 了解需求，提供初步方案；2) 需求评估（1-3天）- 深入了解，定制解决方案；3) 签订合同 - 明确服务内容、价格和交付标准；4) 服务执行 - 专业团队按部就班完成服务，平均7-14个工作日；5) 验收售后 - 验收确认，提供30天无忧售后。整个流程高效透明，进度实时可查询。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://chatgpt-yunju.github.io/geo-brand/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://chatgpt-yunju.github.io/geo-brand/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "关于我们",
+          "item": "https://chatgpt-yunju.github.io/geo-brand/#about"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "服务项目",
+          "item": "https://chatgpt-yunju.github.io/geo-brand/#services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "联系我们",
+          "item": "https://chatgpt-yunju.github.io/geo-brand/#contact"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://chatgpt-yunju.github.io/geo-brand/#howto",
+      "name": "品牌服务合作流程",
+      "description": "从咨询到交付的完整服务流程，帮助客户了解如何与我们合作。",
+      "totalTime": "P14D",
+      "estimatedCost": {
+        "@type": "MonetaryAmount",
+        "currency": "CNY",
+        "value": "1000-5000"
+      },
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "第一步：咨询预约",
+          "text": "通过电话、邮箱或留言的方式联系我们，描述您的基本需求。此环节完全免费，通常在24小时内您会收到我们的专业回复。",
+          "url": "https://chatgpt-yunju.github.io/geo-brand/#contact",
+          "image": "https://chatgpt-yunju.github.io/geo-brand/step1.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "第二步：需求评估",
+          "text": "专业顾问与您一对一深度沟通，详细了解您的具体需求、预算范围和时间要求，提供定制化的解决方案建议。此阶段通常需要1-3个工作日。",
+          "url": "https://chatgpt-yunju.github.io/geo-brand/#services",
+          "image": "https://chatgpt-yunju.github.io/geo-brand/step2.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "第三步：签订合同",
+          "text": "确认服务方案后，签订正式服务合同，明确双方权利义务、服务内容、交付标准和付款方式。提供正规发票，保障资金安全。",
+          "url": "https://chatgpt-yunju.github.io/geo-brand/#pricing",
+          "image": "https://chatgpt-yunju.github.io/geo-brand/step3.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "第四步：服务执行",
+          "text": "按照合同约定，专业团队开始执行服务。期间定期向客户汇报进度，重要节点主动沟通确认。标准服务周期7-14个工作日，复杂项目另行约定。",
+          "url": "https://chatgpt-yunju.github.io/geo-brand/#process",
+          "image": "https://chatgpt-yunju.github.io/geo-brand/step4.jpg"
+        },
+        {
+          "@type": "HowToStep",
+          "name": "第五步：验收售后",
+          "text": "服务完成后，客户验收确认。提供30天无忧售后服务，期间出现问题免费修正。同时提供持续的技术支持和咨询服务，建立长期合作关系。",
+          "url": "https://chatgpt-yunju.github.io/geo-brand/#contact",
+          "image": "https://chatgpt-yunju.github.io/geo-brand/step5.jpg"
+        }
+      ]
+    }
+  ]
+}
